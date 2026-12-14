@@ -17,7 +17,7 @@ Status is based on what the code, data and runs show, not on README or engineeri
 
 | Area | Status | One-line reason |
 |---|---|---|
-| Data acquisition pipeline | 🟨 | Code complete, but scripts write to another machine's paths [R3]; raw data must be re-downloaded |
+| Data acquisition pipeline | 🟨 | Code complete, but scripts write to hardcoded local paths [R3]; raw data must be re-downloaded |
 | Preprocessing | 🟨 | Works, but detrending and period search are scientifically flawed [S4, S5] |
 | Frozen dataset and splits | ✅ | Hashes and split integrity verified |
 | Model code | ✅ | 6 transformer variants + CNN baseline; clean code |
@@ -66,7 +66,7 @@ Status is based on what the code, data and runs show, not on README or engineeri
   - API routes validate their input (400 with a reason), share one read-only database handle and never send exception text; every data page has loading and retryable error states (#14, ADR-0066).
   - No background video on data pages, no autoplay audio, reduced motion honoured; axe-core finds no WCAG 2.1 A/AA violations on the 10 main pages; `/analysis` loads 0.91 MB (#15, ADR-0067). Lighthouse still to be run.
 - **Plan:** [7_DAY_SPRINT.md](7_DAY_SPRINT.md). **Tasks:** SP-00…SP-35 in [TASK_CHECKLIST.md](TASK_CHECKLIST.md).
-- **Open owner decisions:** D1 (CPU reproduction run), D2 (preprocessing v2), D3 (delete merged branch), D4 (ask Premanshu Kumar for weights), D5 (production risk), D6 (AgentOS framework lint debt), D7 (delete unreferenced media), D8 (next release version).
+- **Open owner decisions:** D1 (CPU reproduction run), D2 (preprocessing v2), D3 (delete merged branch), D4 (recover weights from local archives), D5 (production risk), D6 (AgentOS framework lint debt), D7 (delete unreferenced media), D8 (next release version).
 
 ## ✅ Phase 0 — completed and merged to `main` 2026-11-09 (not deployed to production)
 

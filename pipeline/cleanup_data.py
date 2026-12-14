@@ -7,7 +7,7 @@ matches the catalog, and removes the rest (missing/corrupt metadata, class
 mismatches, obsolete folders).
 
 Safety: the batch log is required (--log), and nothing is deleted unless --apply is
-given. Previously the log path was hard-coded to the local machine; when
+given. Previously the log path was hard-coded to a local workstation; when
 it was missing the script carried on with an empty list of successful stars and
 deleted almost every processed folder.
 

@@ -1,7 +1,7 @@
 {
   "description": "Published model artifacts of ASTRA v1.0.0 and their SHA256 hashes. Weights are not stored in git; place recovered files in the models dir (models/saved or ASTRA_MODELS_DIR) and run training/verify_weights.py. See docs/model_recovery.md.",
   "sources": [
-    "astra-platform/data/artifacts/model_registry.json (generated 2026-06-13, records exists=true on the author's machine)",
+    "astra-platform/data/artifacts/model_registry.json (generated 2026-06-13, records exists=true on Premanshu Kumar's machine)",
     "astra-platform/src/lib/data/constants.ts (CHECKPOINT_REGISTRY)",
     "astra-platform/src/lib/server/inference.ts (EXPECTED_CHECKPOINT_SHA256)",
     "models/saved/experiment_metadata_*.json (checkpoint_sha256)",

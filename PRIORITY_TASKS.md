@@ -76,7 +76,7 @@ Effort: **S** ≤ 1 day · **M** 2–5 days.
 **Done when:** the live health shows `DEGRADED` / inference unavailable until T4 + Phase 3 land.
 
 ## T4 — Model weights 🔴 (needs your decision)
-**Question:** do you, or Premanshu Kumar, still have `models/saved/best_star_transformer_shared.pt` (SHA256 `bf374ce4…d388`), `best_star_cnn_dual_aug.pt` and the `*.onnx.data` files?
+**Question:** do local archives still have `models/saved/best_star_transformer_shared.pt` (SHA256 `bf374ce4…d388`), `best_star_cnn_dual_aug.pt` and the `*.onnx.data` files?
 
 - **If yes:**
   - Publish them as a GitHub Release asset or with Git LFS (about 5–7 MB each).

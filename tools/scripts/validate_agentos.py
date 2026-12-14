@@ -13,7 +13,7 @@ import yaml
 from datetime import datetime
 
 # Repository root directory
-REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # local fix: was hard-coded to the local path
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # local fix: was hard-coded to a local path
 
 def read_file_safe(path):
     """Safely reads file contents or returns empty string if error."""
@@ -233,8 +233,9 @@ class Validator:
     def validate_cross_references(self):
         """5. Cross-reference Validation: Scan for broken links."""
         # Find markdown links in all repository markdown files
-        for root_dir, _, files in os.walk(self.root):
-            if ".git" in root_dir or "node_modules" in root_dir:
+        for root_dir, dirs, files in os.walk(self.root):
+            dirs[:] = [d for d in dirs if d not in {".git", "node_modules", ".venv", "venv"}]
+            if ".git" in root_dir or "node_modules" in root_dir or ".venv" in root_dir:
                 continue
             for f in files:
                 if f.endswith(".md"):
@@ -428,8 +429,9 @@ class Validator:
         # Load active decisions index
         decisions_index = read_file_safe(os.path.join(self.root, "context", "decisions.md"))
         
-        for root_dir, _, files in os.walk(self.root):
-            if ".git" in root_dir or "node_modules" in root_dir:
+        for root_dir, dirs, files in os.walk(self.root):
+            dirs[:] = [d for d in dirs if d not in {".git", "node_modules", ".venv", "venv"}]
+            if ".git" in root_dir or "node_modules" in root_dir or ".venv" in root_dir:
                 continue
             for f in files:
                 if f.endswith(".md"):
@@ -923,7 +925,7 @@ class Validator:
         index_path = os.path.join(self.root, "DOCUMENTATION_INDEX.md")
         if os.path.exists(index_path):
             content = read_file_safe(index_path)
-            links = re.findall(r'\(file:///Users/premanshukumar/WorkFlow/agentos-template/([^)]+)\)', content)
+            links = re.findall(r'\(file:///Users/[^/]+/WorkFlow/agentos-template/([^)]+)\)', content)
             for link in links:
                 clean_link = link.split('#')[0]
                 full_link_path = os.path.join(self.root, clean_link)
@@ -938,8 +940,9 @@ class Validator:
         # Structural check of markdown files containing "placeholder" vs "complete"
         complete_files = 0
         total_files = 0
-        for root_dir, _, files in os.walk(self.root):
-            if ".git" in root_dir:
+        for root_dir, dirs, files in os.walk(self.root):
+            dirs[:] = [d for d in dirs if d not in {".git", "node_modules", ".venv", "venv"}]
+            if ".git" in root_dir or "node_modules" in root_dir or ".venv" in root_dir:
                 continue
             for f in files:
                 if f.endswith(".md") or f.endswith(".yml"):

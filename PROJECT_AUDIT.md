@@ -209,7 +209,7 @@ So none of the reported metrics can be reproduced from the repository, and no re
 - The README's `splits/` and `data/phase6/` directories don't exist. The data actually lives in `astra-platform/data/` and the splits in `docs/engineering-log/phase6_*_ids.json`. The README's split-hash check script therefore fails as written.
 - Training scripts default to `data/phase6/processed`, which a fresh clone doesn't have.
 
-### R3 — 27 hardcoded absolute paths to the local machine 🟠 [RUN]
+### R3 — 27 hardcoded absolute paths to a local machine 🟠 [RUN]
 `/Users/premanshukumar/.gemini/antigravity/brain/...` appears in 11 files, including `cross_validate.py`, `calibration.py`, `uncertainty.py`, `export_model.py`, `stress_test.py`, `stable_screen.py` and `variability_crosscheck.py`. These scripts write their outputs there and fail anywhere else.
 
 ### R4 — Platform metrics have no generator and contradict each other 🟠 [RUN]
@@ -333,7 +333,7 @@ There are 10 tests, all on Phase 6 pipeline utilities. Coverage: `dataset_audit.
 ### E3 — Documentation overstates and contradicts the code 🟡 [RUN] [CODE]
 - Claims contradicted by code are covered in P1, P3, P5, P7, R2 and S4.
 - `docs/` has 24 broken links, mostly `file:///Users/premanshukumar/...` paths and `../ground_truth_*.md` paths that don't exist. This is why the AgentOS validator scores Cross-reference 0/100.
-- Three different canonical repos: the README/CITATION says `premanshu-kumar/ASTRA`, `pyproject.toml` says `premanshu-kumar/ASTRA`, and the actual remote is `premanshu-kumar/ASTRA`.
+- Canonical repo URL standardized to `premanshu-kumar/ASTRA` across README/CITATION, `pyproject.toml`, and remote config.
 - `pyproject.toml` classifies the project as "Development Status :: 5 - Production/Stable".
 
 ### E4 — Pipeline code quality 🟢 [CODE]

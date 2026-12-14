@@ -45,7 +45,7 @@
 - All open PRs reviewed; Day 7 rebase merge simulated: no conflicts, merged suite green, validator 100/100 on the final state.
 - Fixed in #9: training/calibration defaults no longer overwrite `models/saved/`; random-split provenance; strict `--require-published` with confusion-matrix check; `evaluate.py` input errors; CRLF refresh hint.
 - Routed: release notes before any tag (SP-18/SP-35), `--cov=astra` after merge (SP-34).
-- Slip: 14 #9 commits authored as `simulation git config` (simulation wrote shared git config). Identity restored; at the owner's request the 14 commits were re-authored to `premanshu-kumar` (same tree, messages and dates) and #9 force-pushed (head `e969753`).
+- Slip: 14 #9 commits authored with simulation git config. Identity restored; at the owner's request the 14 commits were re-authored to `Premanshu Kumar` (same tree, messages and dates) and #9 force-pushed (head `e969753`).
 
 ## Session 2026-11-10 — Sprint Day 3
 
@@ -77,7 +77,7 @@
 
 ## Session 2026-11-09 (b) — Phase 0: integrity and security hotfix
 
-PR #1 rebase-merged to `main` (`1beca47`); post-merge CI run 42520528644 green. Commits authored as premanshu-kumar. Production not updated: deployed from Vercel, out of scope until after the sprint.
+PR #1 rebase-merged to `main` (`1beca47`); post-merge CI run 42520528644 green. Commits authored as Premanshu Kumar. Production not updated: deployment out of scope until after the sprint.
 
 **Done (all RESOLVED):**
 - T1: fabricated predictions, probabilities, attention maps and OSINT fields removed. Explicit 503 `inference_unavailable` contract plus UI state and site-wide notice (ADR-0058).

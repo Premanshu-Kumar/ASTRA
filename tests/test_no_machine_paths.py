@@ -1,6 +1,6 @@
 """No research code may depend on a specific developer machine.
 
-Twenty-seven absolute paths into the local home directory used to decide
+Twenty-seven absolute paths into a local home directory used to decide
 where scripts read data and wrote reports (audit finding R3). Paths now come from
 astra.config.
 """

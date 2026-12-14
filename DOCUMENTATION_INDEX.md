@@ -47,7 +47,7 @@ This is the unified registry of all AgentOS documentation. Every document is cat
 | [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) | Community standards |
 | [SECURITY.md](./SECURITY.md) | Security policy and vulnerability reporting |
 | [SUPPORTED_VERSIONS.md](./SUPPORTED_VERSIONS.md) | Version support matrix |
-| [LICENSE](./LICENSE) | MIT License |
+| [LICENSE](./LICENSE) | Apache License 2.0 |
 
 ---
 

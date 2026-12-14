@@ -1,6 +1,6 @@
 """Scripts write their reports under the configured output dir, even in a fresh clone.
 
-Before astra.config, report writers targeted the local local folders and
+Before astra.config, report writers targeted hardcoded local folders and
 only worked because those folders already existed. They must now create the output
 directory themselves.
 """

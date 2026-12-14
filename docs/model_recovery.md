@@ -15,10 +15,10 @@ None of the published metrics (test accuracy 78.17%, macro F1 0.7677, calibratio
 | Every commit, branch and tag (`git rev-list --all --objects`) | No `.pt`, `.pth`, `.ckpt`, `.torchscript` or `.onnx.data` blob ever committed |
 | Git LFS | Not used (no `filter=lfs` in any `.gitattributes`) |
 | GitHub Releases | None. Tag `v1.1.0` exists but has no release or assets |
-| The "upstream" repository `premanshu-kumar/ASTRA` (cited in `CITATION.cff` and the README) | The same repository: it redirects to `premanshu-kumar/ASTRA` (canonical repository URL), so it isn't a separate copy |
+| The repository URL `premanshu-kumar/ASTRA` (cited in `CITATION.cff` and the README) | Points to this same repository (`premanshu-kumar/ASTRA`), not a separate copy |
 | `.gitignore` | Excludes `*.onnx.data` and `*_smoke.pt`. The lines that would keep the production checkpoints are commented out, and no `.pt` file was ever added |
 | Shipped ONNX files (`astra-platform/data/*.onnx`) | Graphs only (190 KB and 216 KB, opset 18). Each references 46 external tensors in a `.onnx.data` file of at least 5,505,024 bytes, which matches 1.37 M float32 parameters. Neither data file is present |
-| `astra-platform/data/artifacts/model_registry.json` (generated 2026-06-13) | Lists every checkpoint with `exists: true` at `models/saved/...`: the files existed on the local machine when the registry was generated |
+| `astra-platform/data/artifacts/model_registry.json` (generated 2026-06-13) | Lists every checkpoint with `exists: true` at `models/saved/...`: the files existed on Premanshu Kumar's build machine when the registry was generated |
 
 The investigation didn't cover deployment environments; that was out of scope for the sprint.
 
@@ -45,7 +45,7 @@ The published test confusion matrices are kept as images (`models/saved/test_con
 
 ### Path A: recover the original files (preferred)
 
-Owner action, decision D4. Ask Premanshu Kumar for:
+Owner action, decision D4. Recover from Premanshu Kumar's build machine / archives:
 
 1. `best_star_transformer_shared.pt` (required: production model, every headline number)
 2. `best_star_transformer_shared.onnx.data` (web-platform inference)

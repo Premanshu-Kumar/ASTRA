@@ -97,7 +97,7 @@ Details: ADR-0058, ADR-0059, `artifacts/reviews/phase0-gate-review.md`.
 
 ## Phase 1 — Reproducibility foundation (P0, 1–2 weeks)
 
-**Key decision (needs your input):** can the original checkpoints (`models/saved/*.pt` and `*.onnx.data`) be recovered from the local machine?
+**Key decision (needs your input):** can the original checkpoints (`models/saved/*.pt` and `*.onnx.data`) be recovered from Premanshu Kumar's local archives?
 - **Yes** → publish them (GitHub Release asset or Git LFS, or Hugging Face Hub) with SHA256 in a manifest, and re-verify 78.17% from a clean clone.
 - **No** → retrain from the frozen splits with the fixed scripts. Record the result as *v1-retrained*; it will differ somewhat, which is expected. Record this in an ADR.
 

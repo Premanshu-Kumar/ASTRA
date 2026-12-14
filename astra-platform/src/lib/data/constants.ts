@@ -84,5 +84,5 @@ export const DATASET_LINEAGE: { id: string; label: string; description: string; 
 export const AUDIT_EVENTS = [
   { phase: 'Phase 7A', title: 'Pre-Training Verification Gate', status: 'PASS', date: '2026-06-12', description: 'Split integrity, class balance, period balance, array integrity, and model sanity checks.' },
   { phase: 'Phase 7B', title: 'Large-Scale Retraining and Benchmark Suite', status: 'PASS', date: '2026-06-13', description: 'CNN Dual Branch and Transformer Shared retrained from scratch with SEED=42 determinism.' },
-  { phase: 'Phase 7C', title: 'Ground Truth Verification Audit', status: 'PASS', date: '2026-06-13', description: 'Recomputation of metrics, hashes, calibration and uncertainty, as recorded by Premanshu Kumar (0 mismatches reported). See docs/metrics.md for what can be verified.' },
+  { phase: 'Phase 7C', title: 'Ground Truth Verification Audit', status: 'PASS', date: '2026-06-13', description: 'Recomputation of metrics, hashes, calibration and uncertainty, as recorded in the Phase 7C audit (0 mismatches reported). See docs/metrics.md for what can be verified.' },
 ];

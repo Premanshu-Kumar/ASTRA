@@ -17,11 +17,11 @@ related_agent: chief-architect
 
 ## Context
 
-The audit (R2, R3) found 27 absolute paths into the local home directory. Ten scripts wrote reports to local agent folders, reports linked `file:///Users/...`, one script searched the local lightkurve cache, and one read a log file from there.
+The audit (R2, R3) found 27 absolute paths into a local home directory. Ten scripts wrote reports to local agent folders, reports linked `file:///Users/...`, one script searched a local lightkurve cache, and one read a log file from there.
 
 Scripts also disagreed on where data lives (`data/processed` vs `data/phase6/processed`). A fresh clone has the arrays in `astra-platform/data/processed` and the split ids in `docs/engineering-log/`.
 
-Nine report writers only worked because the local folders already existed. One cleanup script deleted almost all processed data when its log path was missing.
+Nine report writers only worked because those local folders already existed. One cleanup script deleted almost all processed data when its log path was missing.
 
 ## Problem Statement
 

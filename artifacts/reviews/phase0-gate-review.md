@@ -54,7 +54,7 @@ Run 42519045208 on the pushed branch: Lint, Python tests 3.11 and 3.12 (21 passe
 - [PR #1](https://github.com/premanshu-kumar/ASTRA/pull/1) rebase-merged 2026-11-08T20:31:10Z UTC; `main` = `1beca47`. The tree is identical to the reviewed head `31bb98f`.
 - Pre-merge review found and fixed 44 CRLF files (`31bb98f`).
 - Post-merge CI on `main`: run 42520528644, 5/5 jobs passed.
-- Production: not updated. It is deployed from Vercel, outside this repository's control.
+- Production: not updated. Deployment is managed outside this repository's CI.
 
 ## Exit decision
 

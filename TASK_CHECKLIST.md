@@ -20,7 +20,7 @@ Never stop after creating a PR when the task includes merging it. Never deploy m
 **Repository conventions**
 - Default branch `main`, no branch protection.
 - Merge strategy: **rebase merge**. History is linear, with no merge commits, and this keeps logical commits intact.
-- Commits authored as `premanshu-kumar`.
+- Commits authored as `Premanshu Kumar`.
 - CI must pass all 5 jobs on `main` today: Lint, Python 3.11, Python 3.12, Dataset integrity, Web platform. After #8 there are 6 (plus Fresh-clone reproduction), and after #4 the AgentOS Health Check runs on every push and PR.
 - During the sprint: one branch and PR per workstream, merged together on Day 7 in dependency order (7_DAY_SPRINT.md §6).
 
@@ -93,7 +93,7 @@ Priority: P0 = must land this sprint · P1 = planned · P2 = optional.
 | 2026-11-09 | SP-11 | README documented flags and paths that do not exist (`--variant`, `--model`, `--split`, `splits/`, `.pt` files, CSV upload) | fixed in #8 |
 | 2026-11-09 | SP-13 | Scripts crashed with `UnicodeEncodeError` when stdout was redirected on Windows (cp1252) | fixed in #8 |
 | 2026-11-10 | SP-14 | `model_registry.json` records the hash of the missing `best_star_transformer_shared.onnx.data` (`5a8fcc0d…`) and the shipped ONNX graph matches its recorded hash, so recovered files can be verified byte for byte | SP-14 (manifest) |
-| 2026-11-10 | SP-14 | `premanshu-kumar/ASTRA` (cited in CITATION.cff/README) is this repository in earlier documentation: not a second source of weights | recorded |
+| 2026-11-10 | SP-14 | `premanshu-kumar/ASTRA` (cited in CITATION.cff/README) is this repository: not a second source of weights | recorded |
 | 2026-11-10 | SP-14 | Temperature file CRLF-converted on Windows, so its registry hash failed | fixed in #9 |
 | 2026-11-10 | SP-15 | Published test confusion matrices exist only as PNGs; transcribed, they reproduce all published test metrics and match the shipped test split | test fixtures in #9 |
 | 2026-11-10 | SP-15 | `docs/reproducibility.md`: every step had a failing command, and its dataset check compared an array hash with the manifest hash (could never pass) | fixed in #9 |
@@ -131,7 +131,7 @@ Priority: P0 = must land this sprint · P1 = planned · P2 = optional.
 | 2026-11-16 | SP-33 | Each merge cancelled the previous `main` CI run (`cancel-in-progress`); AgentOS Validate passed on every intermediate `main` | expected; final run checked |
 | 2026-11-16 | SP-35 | `v1.1.0` is a lightweight tag on 98b1508 (2026-06-13, background-video styling); its release run failed at the archive step (fixed in #3), so no GitHub release exists; CHANGELOG has `[1.0.0]` but no `[1.1.0]` and no `v1.0.0` tag | reconciled in CHANGELOG; next version is D8; no tag changes |
 | 2026-11-16 | SP-33 | Rebase merging gives every commit a new SHA on `main` (same content, author and author date); the SHAs in the task table are the PR-branch commits | use each PR's commit list to map them |
-| 2026-11-10 | Review | Process slip: 14 review-fix commits on #9 were authored as `simulation git config` (simulation script wrote the shared git config); identity restored | owner then chose to re-author them: rewritten to `premanshu-kumar` (content, messages and author dates unchanged; same tree) and #9 force-pushed with lease, head `e969753` |
+| 2026-11-10 | Review | Process slip: 14 review-fix commits on #9 were authored with simulation git config; identity restored | owner then chose to re-author them: rewritten to `Premanshu Kumar` (content, messages and author dates unchanged; same tree) and #9 force-pushed with lease, head `e969753` |
 
 ### Acceptance criteria
 
@@ -221,7 +221,7 @@ Priority: P0 = must land this sprint · P1 = planned · P2 = optional.
 - [x] Security fixes and their tests confirmed in the PR head
 - [x] Merged by rebase merge at 2026-11-08T20:31:10Z UTC; `main` tip `1beca47`
 - [x] `main`'s tree is identical to the reviewed head; post-merge CI on `main` passed (run 42520528644, 5/5 jobs)
-- [x] Deployment status checked, no manual deploy. **Production was not updated:** the live site still served the pre-Phase-0 code after the merge, and GitHub has no deployment integration for this repo. Production is deployed from Vercel and is out of scope until after the sprint (owner decision, 2026-11-09)
+- [x] Deployment status checked, no manual deploy. **Production was not updated:** the live site still served the pre-Phase-0 code after the merge, and GitHub has no deployment integration for this repo. Production deployment was out of scope until after the sprint (owner decision, 2026-11-09)
 - [x] Checklist, `PROJECT_STATUS.md` and AgentOS records updated (this commit)
 
 ## Completed

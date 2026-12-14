@@ -50,7 +50,7 @@ files:
   LICENSE:
     layer: infrastructure
     phase: 1
-    description: "MIT License"
+    description: "Apache License 2.0"
     status: complete
 
   VERSION:

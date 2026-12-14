@@ -28,13 +28,13 @@ is an end-to-end machine learning pipeline for classifying stellar variability f
 | Best model | HybridTransformer (shared) |
 | Test accuracy | 78.17% (95% CI: [71.13%, 85.21%]) |
 | Macro F1 | 0.7677 |
-| Ground truth audits | 8/8 reported PASS by Premanshu Kumar ([what can be verified](metrics.md)) |
+| Ground truth audits | 8/8 reported PASS ([what can be verified](metrics.md)) |
 
 ---
 
 ## Audit Trail
 
-The local audit reports. The trained weights are not in this repository, so the results can't be recomputed from a clone; see [metrics.md](metrics.md) for each number's source:
+Phase 7C audit reports. The trained weights are not in this repository, so the results can't be recomputed from a clone; see [metrics.md](metrics.md) for each number's source:
 
 - [`ground_truth_final_verdict.md`](engineering-log/ground_truth_final_verdict.md) — Master audit verdict
 - [`ground_truth_metrics.md`](engineering-log/ground_truth_metrics.md) — Recomputed metrics with bootstrap CIs

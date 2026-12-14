@@ -167,7 +167,7 @@ ONNX explainability export: `models/saved/best_star_transformer_shared_explain.o
 
 ## Audit Trail
 
-The local Phase 7C audit reports these checks. They are recorded, not reproducible from a clone; see [metrics.md](metrics.md).
+The Phase 7C audit reports these checks. They are recorded, not reproducible from a clone; see [metrics.md](metrics.md).
 
 | Audit | Target | Status |
 |-------|--------|:---:|

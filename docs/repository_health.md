@@ -24,7 +24,7 @@
 
 ### Ground Truth Audit Results
 
-Premanshu Kumar reports all 8 Phase 7C audit tasks as PASS with **0 mismatches** (recorded; see [metrics.md](metrics.md)):
+All 8 Phase 7C audit tasks are reported as PASS with **0 mismatches** (recorded; see [metrics.md](metrics.md)):
 
 | Audit | Target | Result |
 |-------|--------|:------:|
@@ -119,7 +119,7 @@ All checksums sourced from `models/saved/experiment_metadata.json`.
 | `SECURITY.md` | ✅ Complete |
 | `CHANGELOG.md` | ✅ Complete |
 | `CITATION.cff` | ✅ Complete |
-| `LICENSE` | ✅ MIT |
+| `LICENSE` | ✅ Apache-2.0 |
 
 ---
 
@@ -127,7 +127,7 @@ All checksums sourced from `models/saved/experiment_metadata.json`.
 
 | Component | Status |
 |-----------|:------:|
-| License (MIT) | ✅ |
+| License (Apache-2.0) | ✅ |
 | Citation file (CITATION.cff) | ✅ |
 | Code of Conduct | ✅ |
 | Contributing guide | ✅ |

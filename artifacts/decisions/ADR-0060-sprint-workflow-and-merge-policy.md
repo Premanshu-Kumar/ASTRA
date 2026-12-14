@@ -19,7 +19,7 @@ related_agent: planner
 
 The owner's 7-day sprint brief (2026-11-09) requires:
 - one branch and PR per workstream
-- 50+ genuine commits from `premanshu-kumar`
+- 50+ genuine commits from `Premanshu Kumar`
 - merging only after a joint review on Day 7
 - individual commits preserved through rebase merging
 - every PR updating `TASK_CHECKLIST.md` and the other tracker files
@@ -44,7 +44,7 @@ How do we keep per-task tracking current and PRs independently reviewable, while
 2. **Each workstream PR description** is its per-task record: task IDs, changed files, tests and results, acceptance criteria, parent PR.
 3. **Stacked branches** for real dependencies (dossier §6). PR bases stay `main`; children are rebased onto `main` after each parent merges.
 4. **ADR numbers pre-allocated:** 0061 weights recovery/retraining, 0062 evaluation protocol, 0063 metrics source of truth, 0064 preprocessing v2, 0065 configuration and path policy.
-5. **Rebase merge, in dependency order**, after the joint review. Individual commits and their author (`premanshu-kumar`) and author dates are preserved. No squash, no backdating, no artificial commits.
+5. **Rebase merge, in dependency order**, after the joint review. Individual commits and their author (`Premanshu Kumar`) and author dates are preserved. No squash, no backdating, no artificial commits.
 
 ## Consequences
 
